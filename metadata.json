@@ -1,0 +1,5 @@
+{
+  "name": "Smart Elevator Hub",
+  "description": "A high-performance simulation of a 3-elevator bank serving floors -1 to 5, featuring intelligent dispatching logic and real-time visual tracking.",
+  "requestFramePermissions": []
+}
